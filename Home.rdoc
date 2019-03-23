@@ -42,6 +42,8 @@
         "raceID": 2
     },
 
+==== It is necessary to previously have the Race with id 2 in the proper table.
+
 === localhost:8080/weapons
 
 ==== Get
@@ -72,6 +74,8 @@
         "photo": "https://vignette.wikia.nocookie.net/nier/images/9/9b/Cruel_Oath.png/revision/latest?cb=20170430113953",
         "classID": 1,
     },
+
+==== It is necessary to previously have the Class with id 1 in the proper table.
 
 === localhost:8080/podprograms
 
