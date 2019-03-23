@@ -145,4 +145,4 @@
         "photo": "https://vignette.wikia.nocookie.net/nier/images/1/1b/Engels.png/revision/latest?cb=20170430090743"
     }
 
-==== It will create the zones as well with the current boss id in the Zone's BossID column so it's not necessary to explicitly add it.
+==== It will create the zones as well with the current boss id in the proper table so it's not necessary to explicitly add it.
