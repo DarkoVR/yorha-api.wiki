@@ -23,7 +23,7 @@
         "DeletedAt": null,
         "Name": "9S",
         "Occupation": "YoRHa",
-        "Photo": "https://vignette.wikia.nocookie.net/nier/images/8/84/YoRHa_No.9_Type_S.png/revision/latest?cb=20170224142832",
+        "Photo": "https://nierautomata.wiki.fextralife.com/file/Nier-Automata/yorha_2S_character.png",
         "RaceID": 1,
         "Race": {
             "ID": 1,
@@ -38,7 +38,7 @@
     {
         "name": "9S",
         "occupation": "YoRHa",
-        "photo": "https://vignette.wikia.nocookie.net/nier/images/8/84/YoRHa_No.9_Type_S.png/revision/latest?cb=20170224142832",
+        "photo": "https://nierautomata.wiki.fextralife.com/file/Nier-Automata/yorha_2S_character.png",
         "raceID": 2
     }
 
@@ -49,18 +49,19 @@
 ==== Get
     {
         "ID": 1,
-        "CreatedAt": "2019-03-22T20:37:12-06:00",
-        "UpdatedAt": "2019-03-22T20:37:12-06:00",
+        "CreatedAt": "2019-03-23T17:44:12-06:00",
+        "UpdatedAt": "2019-03-23T17:44:12-06:00",
         "DeletedAt": null,
-        "Name": "Cruel oath",
-        "Description": "A black blade used by warriors of the East.",
-        "Ability": "Dark impulse",
-        "Photo": "https://vignette.wikia.nocookie.net/nier/images/9/9b/Cruel_Oath.png/revision/latest?cb=20170430113953",
+        "Name": "Beastbane",
+        "MinAttack": 190,
+        "MaxAttack": 210,
+        "Ability": "Best roar",
+        "Photo": "https://nierautomata.wiki.fextralife.com/file/Nier-Automata/beastbane_01.jpg",
         "ClassID": 1,
         "Class": {
             "ID": 1,
-            "CreatedAt": "2019-03-22T20:37:12-06:00",
-            "UpdatedAt": "2019-03-22T21:00:55.394918559-06:00",
+            "CreatedAt": "2019-03-23T17:44:12-06:00",
+            "UpdatedAt": "2019-03-23T17:48:29.592897867-06:00",
             "DeletedAt": null,
             "Name": "Small sword"
         }
@@ -68,10 +69,11 @@
 
 ==== Post
     {
-        "name": "Cruel oath",
-        "description": "A black blade used by warriors of the East.",
-        "ability": "Dark impulse",
-        "photo": "https://vignette.wikia.nocookie.net/nier/images/9/9b/Cruel_Oath.png/revision/latest?cb=20170430113953",
+        "name": "Beastbane",
+        "minAttack": 190,
+        "maxAttack": 210,
+        "ability": "Best roar",
+        "photo": "https://nierautomata.wiki.fextralife.com/file/Nier-Automata/beastbane_01.jpg",
         "classID": 1,
     }
 
