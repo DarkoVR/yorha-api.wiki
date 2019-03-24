@@ -55,7 +55,7 @@
         "Name": "Beastbane",
         "MinAttack": 190,
         "MaxAttack": 210,
-        "Ability": "Best roar",
+        "Ability": "Beast roar",
         "Photo": "https://nierautomata.wiki.fextralife.com/file/Nier-Automata/beastbane_01.jpg",
         "ClassID": 1,
         "Class": {
