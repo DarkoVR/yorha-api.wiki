@@ -13,6 +13,8 @@
 * Put: localhost:8080/{route}/id
 * Delete: localhost:8080/{route}/id
 
+Every method has basic auth. User: admin, Password: password.
+
 === localhost:8080/automatas
 
 ==== Get
