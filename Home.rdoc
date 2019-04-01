@@ -7,13 +7,12 @@
 * localhost:8080/bosses
 
 == With the basic http methods.
+==== Every method have basic auth. User: admin, Password: password
 * GetAll: localhost:8080/{route}
 * GetOne: localhost:8080/{route}/id
 * Post: localhost:8080/{route}
 * Put: localhost:8080/{route}/id
 * Delete: localhost:8080/{route}/id
-
-==== Every method have basic auth. User: admin, Password: password.
 
 === localhost:8080/automatas
 
@@ -37,14 +36,13 @@
     }
 
 ==== Post
+==== It is necessary to previously have the Race with id 2 in the proper table.
     {
         "name": "9S",
         "occupation": "YoRHa",
         "photo": "https://nierautomata.wiki.fextralife.com/file/Nier-Automata/yorha_2S_character.png",
         "raceID": 2
     }
-
-==== It is necessary to previously have the Race with id 2 in the proper table.
 
 === localhost:8080/weapons
 
@@ -70,16 +68,15 @@
     }
 
 ==== Post
+==== It is necessary to previously have the Class with id 1 in the proper table.
     {
         "name": "Beastbane",
         "minAttack": 190,
         "maxAttack": 210,
         "ability": "Beast roar",
         "photo": "https://nierautomata.wiki.fextralife.com/file/Nier-Automata/beastbane_01.jpg",
-        "classID": 1,
+        "classID": 1
     }
-
-==== It is necessary to previously have the Class with id 1 in the proper table.
 
 === localhost:8080/podprograms
 
@@ -135,6 +132,7 @@
     }
 
 ==== Post
+==== It will create the zones associations as well with the current boss id in the proper table.
     {
         "name": "Engels",
         "faction": "Special unit machines",
@@ -149,9 +147,8 @@
         "photo": "https://vignette.wikia.nocookie.net/nier/images/1/1b/Engels.png/revision/latest?cb=20170430090743"
     }
 
-==== It will create the zones associations as well with the current boss id in the proper table.
-
 ==== Put
+==== In put method, if the requested zone have id it will be updated otherwise the zone will be created.
     {
         "name": "Engels",
         "faction": "Special unit machines",
@@ -167,5 +164,3 @@
         ],
         "photo": "https://vignette.wikia.nocookie.net/nier/images/1/1b/Engels.png/revision/latest?cb=20170430090743"
     }
-
-==== In put method, if the requested zone have id it will be updated otherwise the zone will be created.
