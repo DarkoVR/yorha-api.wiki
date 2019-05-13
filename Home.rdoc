@@ -9,10 +9,10 @@
 == With the basic http methods.
 ==== Every method have basic auth. User: admin, Password: password
 * GetAll: localhost:8080/{route}
-* GetOne: localhost:8080/{route}/id
+* GetOne: localhost:8080/{route}/{id}
 * Post: localhost:8080/{route}
-* Put: localhost:8080/{route}/id
-* Delete: localhost:8080/{route}/id
+* Put: localhost:8080/{route}/{id}
+* Delete: localhost:8080/{route}/{id}
 
 === localhost:8080/automatas
 
